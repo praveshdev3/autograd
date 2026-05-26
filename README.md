@@ -109,23 +109,6 @@ A neuron computes:
 - **Layer** → group of neurons
 - **MLP** → stack of layers forming a neural network
 
-
-```text
-Input Numbers
-      ↓
-Value Objects (track math + gradients)
-      ↓
-Neurons
-      ↓
-Layers
-      ↓
-MLP (full neural network)
-      ↓
-Prediction
-      ↓
-Backward Pass (learning)
-```
-
 #### Summary
 
 This project demonstrates:
